@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=DM+Sans:wght@400;500;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-ink: #121826;
+  --color-paper: #f6f7f9;
+  --color-mist: #e4e8ef;
+  --color-brand: #2b3be5;
+  --color-sale: #e5484d;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
